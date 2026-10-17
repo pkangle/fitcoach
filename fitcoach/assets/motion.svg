@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" rx="28" fill="#e9edde"/>
+<circle cx="580" cy="80" r="42" fill="#d7ed8a"/>
+<path d="M-70 390C70 120 340 510 780 90" fill="none" stroke="#d1d9c0" stroke-width="130"/>
+<g fill="none" stroke="#fafbf7" stroke-width="2"><path d="M-50 350C120 105 365 485 770 52"/><path d="M-50 375C120 130 365 510 770 77"/><path d="M-50 400C120 155 365 535 770 102"/><path d="M-50 425C120 180 365 560 770 127"/></g>
+<ellipse cx="367" cy="326" rx="107" ry="12" fill="#b8c3a4" opacity=".4"/>
+<g stroke-linecap="round" stroke-linejoin="round"><path d="M370 217l-54 41-58-13" fill="none" stroke="#2c4535" stroke-width="25"/><path d="M370 217l30 47 58 35" fill="none" stroke="#385744" stroke-width="27"/><path d="M344 153l41 68" fill="none" stroke="#739349" stroke-width="44"/><path d="M350 160l-40 31-41-23" fill="none" stroke="#d4ad88" stroke-width="14"/><path d="M368 164l45-23 16-33" fill="none" stroke="#d4ad88" stroke-width="14"/><circle cx="338" cy="117" r="23" fill="#d4ad88"/><path d="M318 115q-6-33 25-28 20 1 17 22l-12-9-21 15z" fill="#2b3b30"/><path d="M259 245l-17 14" stroke="#f8f9ed" stroke-width="17"/><path d="M458 299l17 8" stroke="#f8f9ed" stroke-width="17"/></g>
+<g fill="#526b4b"><circle cx="108" cy="94" r="4"/><circle cx="122" cy="94" r="4"/><circle cx="136" cy="94" r="4"/></g>
+<text x="40" y="356" font-size="13" font-family="Segoe UI,sans-serif" letter-spacing="3" fill="#53664a">A LITTLE BETTER, EVERY DAY.</text>
+</svg>

@@ -1,0 +1,36 @@
+[theme]
+base = "light"
+primaryColor = "#344F3B"
+backgroundColor = "#FAFAF5"
+secondaryBackgroundColor = "#F0F1E9"
+textColor = "#25372C"
+linkColor = "#456645"
+borderColor = "#E0E4D8"
+showWidgetBorder = true
+showSidebarBorder = false
+baseRadius = "14px"
+buttonRadius = "full"
+font = "'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif"
+baseFontSize = 14
+headingFontSizes = ["25px", "21px", "17px", "16px", "14px", "13px"]
+headingFontWeights = [700, 650, 600, 600, 500, 500]
+linkUnderline = false
+greenColor = "#527247"
+greenBackgroundColor = "#E9F0DA"
+greenTextColor = "#385330"
+orangeColor = "#B47B4B"
+grayColor = "#758070"
+chartCategoricalColors = ["#527247", "#BCA266", "#7E9D90", "#BB7859"]
+[theme.sidebar]
+backgroundColor = "#243D30"
+secondaryBackgroundColor = "#35513E"
+textColor = "#EFF3E8"
+primaryColor = "#D7ED8A"
+borderColor = "#49624C"
+linkColor = "#D7ED8A"
+[server]
+maxUploadSize = 100
+[client]
+toolbarMode = "minimal"
+[browser]
+gatherUsageStats = false

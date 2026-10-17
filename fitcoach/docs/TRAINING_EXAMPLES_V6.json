@@ -1,0 +1,3128 @@
+{
+  "v6-gym": {
+    "engine_version": 6,
+    "metrics": {
+      "bmi": 22.9,
+      "bmr": 1694,
+      "tdee": 2329,
+      "note": "BMI不能代替体脂测量；Mifflin–St Jeor公式与活动系数只是能量估算。"
+    },
+    "nutrition": {
+      "goal": "增肌",
+      "energy_kcal": 2445,
+      "protein_g": [
+        98,
+        140
+      ],
+      "protein_source": "ISSN-PROTEIN-2017",
+      "notes": [
+        "Mifflin–St Jeor静息代谢估算 × 日常活动系数；活动水平已包含通常训练，不再加回运动消耗。",
+        "起始估算，不是实测消耗或固定减重承诺；结合连续2–4周体重均值与记录复核。",
+        "饮食页可按实际食物记录热量范围或换算营养标签，不自动开一份通用食谱。"
+      ],
+      "source_ids": [
+        "NIDDK-ENERGY",
+        "ISSN-PROTEIN-2017"
+      ]
+    },
+    "sessions": [
+      {
+        "day": "周六",
+        "day_index": 5,
+        "kind": "通用·力量",
+        "title": "增肌 · 全身交替重点A",
+        "focus": "full",
+        "variant": "A",
+        "goal": "增肌",
+        "minutes": 60,
+        "session_type": "mixed",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "leg_press",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "chest_press",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "胸"
+            ],
+            "secondary": [
+              "肩",
+              "三头"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "lat_pulldown",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "背"
+            ],
+            "secondary": [
+              "二头"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "leg_curl",
+            "sets": 2,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "lateral_raise",
+            "sets": 2,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "triceps_pushdown",
+            "sets": 2,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "三头"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "dead_bug",
+            "sets": 2,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "核心"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "elliptical",
+            "sets": 1,
+            "target": 480,
+            "rest": 0,
+            "warmup_minutes": 8
+          }
+        ],
+        "reason": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+        "cardio_minutes": 8,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 8,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "腿举机",
+            "分钟": 4,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "坐姿器械推胸",
+            "分钟": 5,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "高位下拉",
+            "分钟": 5,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "坐姿腿弯举",
+            "分钟": 3,
+            "要求": "2组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "哑铃侧平举",
+            "分钟": 3,
+            "要求": "2组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "绳索三头下压",
+            "分钟": 3,
+            "要求": "2组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "死虫式",
+            "分钟": 4,
+            "要求": "2组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "椭圆机有氧",
+            "分钟": 8,
+            "要求": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 14,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-17",
+        "id": "462b6792235a47c7b16ec4794d053fc2",
+        "completed": false
+      },
+      {
+        "day": "周一",
+        "day_index": 0,
+        "kind": "通用·力量",
+        "title": "增肌 · 全身交替重点B",
+        "focus": "full",
+        "variant": "B",
+        "goal": "增肌",
+        "minutes": 60,
+        "session_type": "mixed",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "leg_curl",
+            "sets": 2,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "seated_row",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "背"
+            ],
+            "secondary": [
+              "二头",
+              "肩"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "chest_press",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "胸"
+            ],
+            "secondary": [
+              "肩",
+              "三头"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "machine_shoulder",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [
+              "三头"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "leg_press",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "cable_curl",
+            "sets": 2,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "二头"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "elliptical",
+            "sets": 1,
+            "target": 480,
+            "rest": 0,
+            "warmup_minutes": 8
+          }
+        ],
+        "reason": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+        "cardio_minutes": 8,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 8,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "坐姿腿弯举",
+            "分钟": 3,
+            "要求": "2组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "坐姿器械划船",
+            "分钟": 5,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "坐姿器械推胸",
+            "分钟": 5,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "坐姿器械肩推",
+            "分钟": 5,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "腿举机",
+            "分钟": 5,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "绳索弯举",
+            "分钟": 3,
+            "要求": "2组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "椭圆机有氧",
+            "分钟": 8,
+            "要求": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 15,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-19",
+        "id": "cfcfcfe4fe93422f957cacdd691e6ae1",
+        "completed": false
+      },
+      {
+        "day": "周三",
+        "day_index": 2,
+        "kind": "通用·力量",
+        "title": "增肌 · 全身交替重点C",
+        "focus": "full",
+        "variant": "C",
+        "goal": "增肌",
+        "minutes": 60,
+        "session_type": "mixed",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "leg_press",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "chest_press",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "胸"
+            ],
+            "secondary": [
+              "肩",
+              "三头"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "seated_row",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "背"
+            ],
+            "secondary": [
+              "二头",
+              "肩"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "reverse_fly",
+            "sets": 2,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [
+              "背"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "cable_curl",
+            "sets": 2,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "二头"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "triceps_pushdown",
+            "sets": 2,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "三头"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "calf",
+            "sets": 2,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "elliptical",
+            "sets": 1,
+            "target": 480,
+            "rest": 0,
+            "warmup_minutes": 8
+          }
+        ],
+        "reason": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+        "cardio_minutes": 8,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 8,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "腿举机",
+            "分钟": 4,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "坐姿器械推胸",
+            "分钟": 5,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "坐姿器械划船",
+            "分钟": 5,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "俯身哑铃反向飞鸟",
+            "分钟": 3,
+            "要求": "2组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "绳索弯举",
+            "分钟": 3,
+            "要求": "2组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "绳索三头下压",
+            "分钟": 3,
+            "要求": "2组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "扶椅提踵",
+            "分钟": 3,
+            "要求": "2组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "椭圆机有氧",
+            "分钟": 8,
+            "要求": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 15,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-21",
+        "id": "55bf71d5731d42e0be0e1deb96a45ffd",
+        "completed": false
+      }
+    ],
+    "prescription": {
+      "goal": "增肌",
+      "novice": true,
+      "sets": 2,
+      "strength_days": 3,
+      "target": 10,
+      "rest": 120,
+      "rep_min": 8,
+      "rep_max": 15,
+      "rir": "约3次余力，先学会动作",
+      "cardio_finish": 8,
+      "warmup_minutes": 8,
+      "cooldown_minutes": 3,
+      "source_ids": [
+        "ACSM-RT-2026",
+        "NSCA-FREQUENCY",
+        "ACSM-WEIGHT-2024",
+        "WHO-ACTIVITY-2020",
+        "CDC-INTENSITY"
+      ],
+      "strategy": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+      "split": "全身"
+    },
+    "weekly_summary": {
+      "strength_sessions": 3,
+      "cardio_minutes": 24,
+      "moderate_cardio_minutes": 24,
+      "moderate_gap_minutes": 126,
+      "pattern_sets": {
+        "蹲": 6,
+        "推": 6,
+        "拉": 6,
+        "屈膝": 4,
+        "肩外展": 2,
+        "伸肘": 4,
+        "抗伸展": 2,
+        "肩推": 2,
+        "屈肘": 4,
+        "肩后展": 2,
+        "小腿": 2
+      },
+      "muscle_sets": {
+        "胸": 6,
+        "背": 6,
+        "腿": 12,
+        "肩": 6,
+        "二头": 4,
+        "三头": 4,
+        "核心": 2
+      },
+      "secondary_sets": {
+        "胸": 0,
+        "背": 2,
+        "腿": 0,
+        "肩": 10,
+        "二头": 6,
+        "三头": 8,
+        "核心": 0
+      },
+      "muscle_frequency": {
+        "胸": 3,
+        "背": 3,
+        "腿": 3,
+        "肩": 3,
+        "二头": 3,
+        "三头": 3,
+        "核心": 1
+      },
+      "missing_muscles": [],
+      "missing_direct": [],
+      "count_note": "主练组与辅助参与组分别列出，不叠加成所谓有效组；纯徒手拉类阻力有限。有氧为计划时间，实际强度不能由运动名称保证。"
+    },
+    "notes": [
+      "基础动作可以重合，目标差别体现在周频率、正式组量、余力、休息和有氧配比。",
+      "具体组次、目标差异和进阶阈值属于项目的保守起步规则，并非从指南逐字复制的个人处方。",
+      "每周150–300分钟中等强度有氧是长期目标，按可坚持的量逐步增加；力量分钟数不计作有氧。"
+    ],
+    "weekly_minutes": 180,
+    "adjustment": "目标对应的起步负荷",
+    "profile_snapshot": {
+      "name": "新手·健身房",
+      "age": 21,
+      "sex": "男",
+      "height": 175.0,
+      "weight": 70.0,
+      "goal": "增肌",
+      "experience": "新手",
+      "activity": "轻度活动",
+      "days": [
+        0,
+        2,
+        5
+      ],
+      "minutes": 60,
+      "equipment": "健身房",
+      "sport": "无",
+      "skill": "投篮",
+      "court": false,
+      "basketball": false,
+      "diet": "普通饮食",
+      "allergies": "",
+      "risk": false,
+      "gym_resources": [
+        "器械推胸",
+        "高位下拉",
+        "坐姿划船",
+        "腿举",
+        "腿弯举",
+        "腿屈伸",
+        "肩推器械",
+        "龙门架",
+        "哑铃",
+        "杠铃与保护架",
+        "训练凳",
+        "单车",
+        "椭圆机",
+        "跑步机"
+      ],
+      "split": "自动",
+      "cardio": "自动"
+    },
+    "revision": "b454266991294e66bc6c34d49a57e8ec",
+    "start": "2026-10-17",
+    "end": "2026-10-23",
+    "evidence": [
+      {
+        "id": "WHO-ACTIVITY-2020",
+        "title": "WHO Guidelines on Physical Activity and Sedentary Behaviour",
+        "publisher": "世界卫生组织",
+        "year": "2020",
+        "kind": "国际公共卫生指南",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK566046/",
+        "reviewed_at": "2026-10-13",
+        "population": "一般成年人；特殊人群需适配",
+        "tags": [
+          "减脂",
+          "增肌",
+          "维持",
+          "有氧",
+          "力量",
+          "运动",
+          "训练",
+          "篮球"
+        ],
+        "summary": "成年人每周建议150–300分钟中等强度有氧活动，或等量高强度活动，并在每周至少2天进行主要肌群的力量训练。活动较少者从少量开始逐步增加。",
+        "limits": "公共健康目标不是个体必须立即达到的训练处方；不能把力量训练分钟数全部算作有氧。",
+        "approved": true
+      },
+      {
+        "id": "ACSM-RT-2026",
+        "title": "ACSM 2026 Resistance Training Guidelines：官方更新摘要",
+        "publisher": "美国运动医学会 ACSM",
+        "year": "2026",
+        "kind": "专业学会官方摘要",
+        "url": "https://acsm.org/resistance-training-guidelines-update-2026/",
+        "population": "健康成年人；竞技运动员需进一步专项设计",
+        "tags": [
+          "增肌",
+          "减脂",
+          "维持",
+          "力量",
+          "训练",
+          "组数",
+          "余力",
+          "力竭",
+          "进阶"
+        ],
+        "summary": "规律训练主要肌群、按目标调整负荷和周训练量。增肌通常受益于较高周训练量；居家与徒手阻力训练也有价值。一般健康成人不必把每组力竭或复杂周期化作为前提。",
+        "limits": "已核验官方更新摘要，未获取全文。项目组次、休息和进阶阈值不是该学会给用户开出的处方；起步模板不保证达到最优增肌量。",
+        "reviewed_at": "2026-10-16",
+        "approved": true
+      },
+      {
+        "id": "ISSN-PROTEIN-2017",
+        "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+        "publisher": "国际运动营养学会 ISSN",
+        "year": "2017",
+        "kind": "专业学会立场声明",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/",
+        "reviewed_at": "2026-10-13",
+        "population": "健康、规律运动的成年人",
+        "tags": [
+          "增肌",
+          "减脂",
+          "蛋白质",
+          "蛋白粉",
+          "营养",
+          "恢复"
+        ],
+        "summary": "对多数健康运动者，每日总蛋白质1.4–2.0克/千克体重通常足以支持肌肉维持与增长。阻力训练和蛋白质摄入共同支持肌蛋白合成。",
+        "limits": "该区间不是人人都应执行的医疗处方。肾病等特殊情况不适用本系统的自动换算，也不代表必须购买蛋白粉。",
+        "approved": true
+      },
+      {
+        "id": "NIDDK-ENERGY",
+        "title": "About the Body Weight Planner",
+        "publisher": "美国国立糖尿病、消化与肾病研究所 NIDDK",
+        "year": "持续更新网页",
+        "kind": "官方能量与活动规划工具说明",
+        "url": "https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner",
+        "tags": [
+          "热量",
+          "能量",
+          "缺口",
+          "减脂",
+          "增肌",
+          "体重",
+          "饮食"
+        ],
+        "summary": "个体体重管理需要将能量摄入和身体活动共同考虑。该官方工具可个性化规划摄入、活动与维持阶段。",
+        "population": "成人，非孕期或哺乳期人群",
+        "limits": "本项目只使用Mifflin–St Jeor与活动系数作起始估算，没有复现NIDDK动态模型；目标百分比为项目设置，不预测固定减重速度。",
+        "approved": true,
+        "reviewed_at": "2026-10-17"
+      },
+      {
+        "id": "NSCA-FREQUENCY",
+        "title": "Determination of Resistance Training Frequency",
+        "publisher": "美国国家体能协会 NSCA",
+        "year": "2017",
+        "kind": "私人教练教材官方节选",
+        "url": "https://www.nsca.com/education/articles/kinetic-select/determination-of-resistance-training-frequency/",
+        "population": "个人训练客户；结合训练经验与整体负担",
+        "tags": [
+          "增肌",
+          "减脂",
+          "维持",
+          "力量",
+          "训练",
+          "频率",
+          "恢复",
+          "排期",
+          "分化"
+        ],
+        "summary": "新手可用每周2–3次不连续的全身阻力训练起步。有经验者可用上下肢分化增加训练频率，同部位留出恢复时间；生活与其他运动负担也会影响排期。",
+        "limits": "教材节选用于频率与恢复原则；本项目按可用日期生成日历，不照搬其面向高级训练者的高频安排。",
+        "reviewed_at": "2026-10-16",
+        "approved": true
+      },
+      {
+        "id": "ACSM-WEIGHT-2024",
+        "title": "Physical Activity and Excess Body Weight and Adiposity for Adults",
+        "publisher": "美国运动医学会 ACSM",
+        "year": "2024",
+        "kind": "专业学会共识摘要",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39277776/",
+        "population": "成人体重和脂肪管理，活动应个体适配",
+        "tags": [
+          "减脂",
+          "减重",
+          "有氧",
+          "运动",
+          "训练",
+          "体重"
+        ],
+        "summary": "体重管理中的身体活动应适当渐进到每周至少150分钟中等强度；收益与活动量有关。没有单一运动模式对减重普遍最优，应结合多种活动及个体条件。",
+        "limits": "仅核验摘要，不把某一种有氧或固定消耗量当作减脂保证。本周起步不足150分钟会显示差距，不强迫新手立即补齐。",
+        "reviewed_at": "2026-10-16",
+        "approved": true
+      },
+      {
+        "id": "CDC-INTENSITY",
+        "title": "How to Measure Physical Activity Intensity",
+        "publisher": "美国疾病控制与预防中心 CDC",
+        "year": "2025",
+        "kind": "官方活动强度解释",
+        "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+        "tags": [
+          "有氧",
+          "强度",
+          "快走",
+          "慢跑",
+          "单车",
+          "椭圆机",
+          "RPE",
+          "训练"
+        ],
+        "summary": "中等相对强度可用0–10评分中的5–6或能说话但不能唱歌判断；较高强度通常只能说几个词。快走、骑行或慢跑是否适合，应结合个人体能与实际强度。",
+        "population": "一般活动强度解释",
+        "limits": "运动名称和器械速度不能保证用户达到某种强度；本项目不会把恢复步行计入中高强度目标。",
+        "approved": true,
+        "reviewed_at": "2026-10-17"
+      }
+    ],
+    "changes": []
+  },
+  "v6-home": {
+    "engine_version": 6,
+    "metrics": {
+      "bmi": 22.9,
+      "bmr": 1694,
+      "tdee": 2329,
+      "note": "BMI不能代替体脂测量；Mifflin–St Jeor公式与活动系数只是能量估算。"
+    },
+    "nutrition": {
+      "goal": "减脂",
+      "energy_kcal": 1980,
+      "protein_g": [
+        98,
+        140
+      ],
+      "protein_source": "ISSN-PROTEIN-2017",
+      "notes": [
+        "Mifflin–St Jeor静息代谢估算 × 日常活动系数；活动水平已包含通常训练，不再加回运动消耗。",
+        "起始估算，不是实测消耗或固定减重承诺；结合连续2–4周体重均值与记录复核。",
+        "饮食页可按实际食物记录热量范围或换算营养标签，不自动开一份通用食谱。"
+      ],
+      "source_ids": [
+        "NIDDK-ENERGY",
+        "ISSN-PROTEIN-2017"
+      ]
+    },
+    "sessions": [
+      {
+        "day": "周六",
+        "day_index": 5,
+        "kind": "通用·力量",
+        "title": "减脂 · 全身交替重点A",
+        "focus": "full",
+        "variant": "A",
+        "goal": "减脂",
+        "minutes": 30,
+        "session_type": "strength",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "squat",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [
+              "核心"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "incline_push",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "胸"
+            ],
+            "secondary": [
+              "肩",
+              "三头"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "prone_w",
+            "sets": 1,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "背"
+            ],
+            "secondary": [
+              "肩"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "bridge",
+            "sets": 1,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [
+              "核心"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "prone_y",
+            "sets": 1,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [
+              "背"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "close_knee_push",
+            "sets": 1,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "三头"
+            ],
+            "secondary": [
+              "胸",
+              "肩"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "dead_bug",
+            "sets": 1,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "核心"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          }
+        ],
+        "reason": "减脂保留覆盖全身的力量训练，以饮食热量缺口为主，结合达到目标强度的有氧；不把力量课改成无限高次数。",
+        "cardio_minutes": 0,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [
+          "减脂课保留主要复合动作，用部分辅助组的时间安排有氧；不是用更多次数或缩短休息代替强度。",
+          "按时间预算减少了正式组，组间休息未被压缩。",
+          "背与二头仅为低阻力控制/自我阻力练习，缺少可量化的拉类负荷；可考虑补充哑铃或拉力器材。"
+        ],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 8,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "徒手深蹲",
+            "分钟": 4,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "高位支撑俯卧撑",
+            "分钟": 4,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "俯卧W抬臂",
+            "分钟": 1,
+            "要求": "1组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "仰卧臀桥",
+            "分钟": 1,
+            "要求": "1组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "俯卧Y抬臂",
+            "分钟": 1,
+            "要求": "1组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "窄距跪姿俯卧撑",
+            "分钟": 1,
+            "要求": "1组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "死虫式",
+            "分钟": 2,
+            "要求": "1组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 5,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-17",
+        "id": "aa973173d02f4858adab0170250a9553",
+        "completed": false
+      },
+      {
+        "day": "周一",
+        "day_index": 0,
+        "kind": "通用·力量",
+        "title": "减脂 · 全身交替重点B",
+        "focus": "full",
+        "variant": "B",
+        "goal": "减脂",
+        "minutes": 30,
+        "session_type": "strength",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "bridge",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [
+              "核心"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "prone_w",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "背"
+            ],
+            "secondary": [
+              "肩"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "incline_push",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "胸"
+            ],
+            "secondary": [
+              "肩",
+              "三头"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "prone_y",
+            "sets": 1,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [
+              "背"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "squat",
+            "sets": 1,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [
+              "核心"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "self_curl",
+            "sets": 1,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "二头"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          }
+        ],
+        "reason": "减脂保留覆盖全身的力量训练，以饮食热量缺口为主，结合达到目标强度的有氧；不把力量课改成无限高次数。",
+        "cardio_minutes": 0,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [
+          "减脂课保留主要复合动作，用部分辅助组的时间安排有氧；不是用更多次数或缩短休息代替强度。",
+          "按时间预算减少了正式组，组间休息未被压缩。",
+          "背与二头仅为低阻力控制/自我阻力练习，缺少可量化的拉类负荷；可考虑补充哑铃或拉力器材。"
+        ],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 8,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "仰卧臀桥",
+            "分钟": 4,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "俯卧W抬臂",
+            "分钟": 4,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "高位支撑俯卧撑",
+            "分钟": 4,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "俯卧Y抬臂",
+            "分钟": 1,
+            "要求": "1组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "徒手深蹲",
+            "分钟": 1,
+            "要求": "1组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "自我阻力弯举",
+            "分钟": 2,
+            "要求": "1组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 3,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-19",
+        "id": "5cf34e2263d347d285c1f0642ee7427c",
+        "completed": false
+      },
+      {
+        "day": "周三",
+        "day_index": 2,
+        "kind": "通用·力量",
+        "title": "减脂 · 全身交替重点C",
+        "focus": "full",
+        "variant": "C",
+        "goal": "减脂",
+        "minutes": 30,
+        "session_type": "strength",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "squat",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [
+              "核心"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "incline_push",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "胸"
+            ],
+            "secondary": [
+              "肩",
+              "三头"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "prone_w",
+            "sets": 2,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "背"
+            ],
+            "secondary": [
+              "肩"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "self_curl",
+            "sets": 1,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "二头"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "close_knee_push",
+            "sets": 1,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "三头"
+            ],
+            "secondary": [
+              "胸",
+              "肩"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "calf",
+            "sets": 1,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约3次余力，先学会动作",
+            "warmup_minutes": 8,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          }
+        ],
+        "reason": "减脂保留覆盖全身的力量训练，以饮食热量缺口为主，结合达到目标强度的有氧；不把力量课改成无限高次数。",
+        "cardio_minutes": 0,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [
+          "减脂课保留主要复合动作，用部分辅助组的时间安排有氧；不是用更多次数或缩短休息代替强度。",
+          "按时间预算减少了正式组，组间休息未被压缩。",
+          "背与二头仅为低阻力控制/自我阻力练习，缺少可量化的拉类负荷；可考虑补充哑铃或拉力器材。"
+        ],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 8,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "徒手深蹲",
+            "分钟": 4,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "高位支撑俯卧撑",
+            "分钟": 4,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "俯卧W抬臂",
+            "分钟": 4,
+            "要求": "2组×10次，组间休息120秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "自我阻力弯举",
+            "分钟": 2,
+            "要求": "1组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "窄距跪姿俯卧撑",
+            "分钟": 1,
+            "要求": "1组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "扶椅提踵",
+            "分钟": 1,
+            "要求": "1组×12次，组间休息60秒；约3次余力，先学会动作"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 3,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-21",
+        "id": "f8f77654f0bd494a8dad4a8bc90774f3",
+        "completed": false
+      }
+    ],
+    "prescription": {
+      "goal": "减脂",
+      "novice": true,
+      "sets": 2,
+      "strength_days": 3,
+      "target": 10,
+      "rest": 120,
+      "rep_min": 8,
+      "rep_max": 15,
+      "rir": "约3次余力，先学会动作",
+      "cardio_finish": 15,
+      "warmup_minutes": 8,
+      "cooldown_minutes": 3,
+      "source_ids": [
+        "ACSM-RT-2026",
+        "NSCA-FREQUENCY",
+        "ACSM-WEIGHT-2024",
+        "WHO-ACTIVITY-2020",
+        "CDC-INTENSITY"
+      ],
+      "strategy": "减脂保留覆盖全身的力量训练，以饮食热量缺口为主，结合达到目标强度的有氧；不把力量课改成无限高次数。",
+      "split": "全身"
+    },
+    "weekly_summary": {
+      "strength_sessions": 3,
+      "cardio_minutes": 0,
+      "moderate_cardio_minutes": 0,
+      "moderate_gap_minutes": 150,
+      "pattern_sets": {
+        "蹲": 5,
+        "推": 6,
+        "拉": 5,
+        "髋伸": 3,
+        "肩外展": 2,
+        "伸肘": 2,
+        "抗伸展": 1,
+        "屈肘": 2,
+        "小腿": 1
+      },
+      "muscle_sets": {
+        "胸": 6,
+        "背": 5,
+        "腿": 9,
+        "肩": 2,
+        "二头": 2,
+        "三头": 2,
+        "核心": 1
+      },
+      "secondary_sets": {
+        "胸": 2,
+        "背": 2,
+        "腿": 0,
+        "肩": 13,
+        "二头": 0,
+        "三头": 6,
+        "核心": 8
+      },
+      "muscle_frequency": {
+        "胸": 3,
+        "背": 3,
+        "腿": 3,
+        "肩": 3,
+        "二头": 2,
+        "三头": 3,
+        "核心": 3
+      },
+      "missing_muscles": [],
+      "missing_direct": [],
+      "count_note": "主练组与辅助参与组分别列出，不叠加成所谓有效组；纯徒手拉类阻力有限。有氧为计划时间，实际强度不能由运动名称保证。"
+    },
+    "notes": [
+      "纯徒手条件无法充分提供背阔肌、二头等拉类阻力。会安排低阻力控制练习并标记局限，不能称为完整健身房增肌方案。",
+      "基础动作可以重合，目标差别体现在周频率、正式组量、余力、休息和有氧配比。",
+      "具体组次、目标差异和进阶阈值属于项目的保守起步规则，并非从指南逐字复制的个人处方。",
+      "每周150–300分钟中等强度有氧是长期目标，按可坚持的量逐步增加；力量分钟数不计作有氧。"
+    ],
+    "weekly_minutes": 90,
+    "adjustment": "目标对应的起步负荷",
+    "profile_snapshot": {
+      "name": "新手·徒手",
+      "age": 21,
+      "sex": "男",
+      "height": 175.0,
+      "weight": 70.0,
+      "goal": "减脂",
+      "experience": "新手",
+      "activity": "轻度活动",
+      "days": [
+        0,
+        2,
+        5
+      ],
+      "minutes": 30,
+      "equipment": "徒手",
+      "sport": "无",
+      "skill": "投篮",
+      "court": false,
+      "basketball": false,
+      "diet": "普通饮食",
+      "allergies": "",
+      "risk": false,
+      "gym_resources": [
+        "器械推胸",
+        "高位下拉",
+        "坐姿划船",
+        "腿举",
+        "腿弯举",
+        "腿屈伸",
+        "肩推器械",
+        "龙门架",
+        "哑铃",
+        "杠铃与保护架",
+        "训练凳",
+        "单车",
+        "椭圆机",
+        "跑步机"
+      ],
+      "split": "自动",
+      "cardio": "自动"
+    },
+    "revision": "9aa914a489714244a08205b657ef534f",
+    "start": "2026-10-17",
+    "end": "2026-10-23",
+    "evidence": [
+      {
+        "id": "WHO-ACTIVITY-2020",
+        "title": "WHO Guidelines on Physical Activity and Sedentary Behaviour",
+        "publisher": "世界卫生组织",
+        "year": "2020",
+        "kind": "国际公共卫生指南",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK566046/",
+        "reviewed_at": "2026-10-13",
+        "population": "一般成年人；特殊人群需适配",
+        "tags": [
+          "减脂",
+          "增肌",
+          "维持",
+          "有氧",
+          "力量",
+          "运动",
+          "训练",
+          "篮球"
+        ],
+        "summary": "成年人每周建议150–300分钟中等强度有氧活动，或等量高强度活动，并在每周至少2天进行主要肌群的力量训练。活动较少者从少量开始逐步增加。",
+        "limits": "公共健康目标不是个体必须立即达到的训练处方；不能把力量训练分钟数全部算作有氧。",
+        "approved": true
+      },
+      {
+        "id": "ACSM-RT-2026",
+        "title": "ACSM 2026 Resistance Training Guidelines：官方更新摘要",
+        "publisher": "美国运动医学会 ACSM",
+        "year": "2026",
+        "kind": "专业学会官方摘要",
+        "url": "https://acsm.org/resistance-training-guidelines-update-2026/",
+        "population": "健康成年人；竞技运动员需进一步专项设计",
+        "tags": [
+          "增肌",
+          "减脂",
+          "维持",
+          "力量",
+          "训练",
+          "组数",
+          "余力",
+          "力竭",
+          "进阶"
+        ],
+        "summary": "规律训练主要肌群、按目标调整负荷和周训练量。增肌通常受益于较高周训练量；居家与徒手阻力训练也有价值。一般健康成人不必把每组力竭或复杂周期化作为前提。",
+        "limits": "已核验官方更新摘要，未获取全文。项目组次、休息和进阶阈值不是该学会给用户开出的处方；起步模板不保证达到最优增肌量。",
+        "reviewed_at": "2026-10-16",
+        "approved": true
+      },
+      {
+        "id": "ACSM-WEIGHT-2024",
+        "title": "Physical Activity and Excess Body Weight and Adiposity for Adults",
+        "publisher": "美国运动医学会 ACSM",
+        "year": "2024",
+        "kind": "专业学会共识摘要",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39277776/",
+        "population": "成人体重和脂肪管理，活动应个体适配",
+        "tags": [
+          "减脂",
+          "减重",
+          "有氧",
+          "运动",
+          "训练",
+          "体重"
+        ],
+        "summary": "体重管理中的身体活动应适当渐进到每周至少150分钟中等强度；收益与活动量有关。没有单一运动模式对减重普遍最优，应结合多种活动及个体条件。",
+        "limits": "仅核验摘要，不把某一种有氧或固定消耗量当作减脂保证。本周起步不足150分钟会显示差距，不强迫新手立即补齐。",
+        "reviewed_at": "2026-10-16",
+        "approved": true
+      },
+      {
+        "id": "ISSN-PROTEIN-2017",
+        "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+        "publisher": "国际运动营养学会 ISSN",
+        "year": "2017",
+        "kind": "专业学会立场声明",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/",
+        "reviewed_at": "2026-10-13",
+        "population": "健康、规律运动的成年人",
+        "tags": [
+          "增肌",
+          "减脂",
+          "蛋白质",
+          "蛋白粉",
+          "营养",
+          "恢复"
+        ],
+        "summary": "对多数健康运动者，每日总蛋白质1.4–2.0克/千克体重通常足以支持肌肉维持与增长。阻力训练和蛋白质摄入共同支持肌蛋白合成。",
+        "limits": "该区间不是人人都应执行的医疗处方。肾病等特殊情况不适用本系统的自动换算，也不代表必须购买蛋白粉。",
+        "approved": true
+      },
+      {
+        "id": "NHC-2024-FOOD",
+        "title": "成人肥胖食养指南（2024年版）问答",
+        "publisher": "国家卫生健康委",
+        "year": "2024",
+        "kind": "官方指南解读",
+        "url": "https://www.nhc.gov.cn/sps/c100088/202402/9ba512ba8e314a47a181db11d2fa188d/files/1743476135429_97340.pdf",
+        "reviewed_at": "2026-10-13",
+        "population": "成人肥胖人群；不能直接套用于所有正常体重者",
+        "tags": [
+          "减脂",
+          "饮食",
+          "肥胖",
+          "减重",
+          "热量",
+          "能量"
+        ],
+        "summary": "成人肥胖食养强调控制总能量、改善膳食结构和规律进餐。采用高蛋白、低碳水、间歇性断食等特殊膳食方案，应有专业人员指导。",
+        "limits": "本项目仅保存人工整理的摘要，不提供中医辨证、药食方或疾病治疗方案。",
+        "approved": true
+      },
+      {
+        "id": "NSCA-FREQUENCY",
+        "title": "Determination of Resistance Training Frequency",
+        "publisher": "美国国家体能协会 NSCA",
+        "year": "2017",
+        "kind": "私人教练教材官方节选",
+        "url": "https://www.nsca.com/education/articles/kinetic-select/determination-of-resistance-training-frequency/",
+        "population": "个人训练客户；结合训练经验与整体负担",
+        "tags": [
+          "增肌",
+          "减脂",
+          "维持",
+          "力量",
+          "训练",
+          "频率",
+          "恢复",
+          "排期",
+          "分化"
+        ],
+        "summary": "新手可用每周2–3次不连续的全身阻力训练起步。有经验者可用上下肢分化增加训练频率，同部位留出恢复时间；生活与其他运动负担也会影响排期。",
+        "limits": "教材节选用于频率与恢复原则；本项目按可用日期生成日历，不照搬其面向高级训练者的高频安排。",
+        "reviewed_at": "2026-10-16",
+        "approved": true
+      },
+      {
+        "id": "CDC-INTENSITY",
+        "title": "How to Measure Physical Activity Intensity",
+        "publisher": "美国疾病控制与预防中心 CDC",
+        "year": "2025",
+        "kind": "官方活动强度解释",
+        "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+        "tags": [
+          "有氧",
+          "强度",
+          "快走",
+          "慢跑",
+          "单车",
+          "椭圆机",
+          "RPE",
+          "训练"
+        ],
+        "summary": "中等相对强度可用0–10评分中的5–6或能说话但不能唱歌判断；较高强度通常只能说几个词。快走、骑行或慢跑是否适合，应结合个人体能与实际强度。",
+        "population": "一般活动强度解释",
+        "limits": "运动名称和器械速度不能保证用户达到某种强度；本项目不会把恢复步行计入中高强度目标。",
+        "approved": true,
+        "reviewed_at": "2026-10-17"
+      },
+      {
+        "id": "NIDDK-ENERGY",
+        "title": "About the Body Weight Planner",
+        "publisher": "美国国立糖尿病、消化与肾病研究所 NIDDK",
+        "year": "持续更新网页",
+        "kind": "官方能量与活动规划工具说明",
+        "url": "https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner",
+        "tags": [
+          "热量",
+          "能量",
+          "缺口",
+          "减脂",
+          "增肌",
+          "体重",
+          "饮食"
+        ],
+        "summary": "个体体重管理需要将能量摄入和身体活动共同考虑。该官方工具可个性化规划摄入、活动与维持阶段。",
+        "population": "成人，非孕期或哺乳期人群",
+        "limits": "本项目只使用Mifflin–St Jeor与活动系数作起始估算，没有复现NIDDK动态模型；目标百分比为项目设置，不预测固定减重速度。",
+        "approved": true,
+        "reviewed_at": "2026-10-17"
+      }
+    ],
+    "changes": []
+  },
+  "v6-ppl": {
+    "engine_version": 6,
+    "metrics": {
+      "bmi": 22.9,
+      "bmr": 1694,
+      "tdee": 2329,
+      "note": "BMI不能代替体脂测量；Mifflin–St Jeor公式与活动系数只是能量估算。"
+    },
+    "nutrition": {
+      "goal": "增肌",
+      "energy_kcal": 2445,
+      "protein_g": [
+        98,
+        140
+      ],
+      "protein_source": "ISSN-PROTEIN-2017",
+      "notes": [
+        "Mifflin–St Jeor静息代谢估算 × 日常活动系数；活动水平已包含通常训练，不再加回运动消耗。",
+        "起始估算，不是实测消耗或固定减重承诺；结合连续2–4周体重均值与记录复核。",
+        "饮食页可按实际食物记录热量范围或换算营养标签，不自动开一份通用食谱。"
+      ],
+      "source_ids": [
+        "NIDDK-ENERGY",
+        "ISSN-PROTEIN-2017"
+      ]
+    },
+    "sessions": [
+      {
+        "day": "周六",
+        "day_index": 5,
+        "kind": "通用·力量",
+        "title": "增肌 · 下肢 · 腿A",
+        "focus": "legs",
+        "variant": "A",
+        "goal": "增肌",
+        "minutes": 60,
+        "session_type": "mixed",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "leg_press",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "db_rdl",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [
+              "背",
+              "核心"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "leg_extension",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "leg_curl",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "calf",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "dead_bug",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "核心"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "elliptical",
+            "sets": 1,
+            "target": 480,
+            "rest": 0,
+            "warmup_minutes": 6
+          }
+        ],
+        "reason": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+        "cardio_minutes": 8,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 6,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "腿举机",
+            "分钟": 6,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "哑铃罗马尼亚硬拉",
+            "分钟": 7,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "坐姿腿屈伸",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "坐姿腿弯举",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "扶椅提踵",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "死虫式",
+            "分钟": 7,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "椭圆机有氧",
+            "分钟": 8,
+            "要求": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 8,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-17",
+        "id": "c336ddd28a2841d0af163cf5d3686252",
+        "completed": false
+      },
+      {
+        "day": "周一",
+        "day_index": 0,
+        "kind": "通用·力量",
+        "title": "增肌 · 胸肩三头 · 推A",
+        "focus": "push",
+        "variant": "A",
+        "goal": "增肌",
+        "minutes": 60,
+        "session_type": "mixed",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "barbell_press",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "胸"
+            ],
+            "secondary": [
+              "肩",
+              "三头"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "incline_db_press",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "胸"
+            ],
+            "secondary": [
+              "肩",
+              "三头"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "machine_shoulder",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [
+              "三头"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "lateral_raise",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "triceps_pushdown",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "三头"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "elliptical",
+            "sets": 1,
+            "target": 480,
+            "rest": 0,
+            "warmup_minutes": 6
+          }
+        ],
+        "reason": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+        "cardio_minutes": 8,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 6,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "杠铃平板卧推",
+            "分钟": 6,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "上斜哑铃卧推",
+            "分钟": 7,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "坐姿器械肩推",
+            "分钟": 7,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "哑铃侧平举",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "绳索三头下压",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "椭圆机有氧",
+            "分钟": 8,
+            "要求": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 13,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-19",
+        "id": "208c7159f5f241a89fe14e9f25aab710",
+        "completed": false
+      },
+      {
+        "day": "周二",
+        "day_index": 1,
+        "kind": "通用·力量",
+        "title": "增肌 · 背后二头 · 拉A",
+        "focus": "pull",
+        "variant": "A",
+        "goal": "增肌",
+        "minutes": 60,
+        "session_type": "mixed",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "lat_pulldown",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "背"
+            ],
+            "secondary": [
+              "二头"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "seated_row",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "背"
+            ],
+            "secondary": [
+              "二头",
+              "肩"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "reverse_fly",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [
+              "背"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "cable_curl",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "二头"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "dead_bug",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "核心"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "elliptical",
+            "sets": 1,
+            "target": 480,
+            "rest": 0,
+            "warmup_minutes": 6
+          }
+        ],
+        "reason": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+        "cardio_minutes": 8,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 6,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "高位下拉",
+            "分钟": 6,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "坐姿器械划船",
+            "分钟": 7,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "俯身哑铃反向飞鸟",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "绳索弯举",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "死虫式",
+            "分钟": 7,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "椭圆机有氧",
+            "分钟": 8,
+            "要求": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 13,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-20",
+        "id": "c52ab86fab7740659545e71f8ada970d",
+        "completed": false
+      },
+      {
+        "day": "周三",
+        "day_index": 2,
+        "kind": "通用·力量",
+        "title": "增肌 · 下肢 · 腿B",
+        "focus": "legs",
+        "variant": "B",
+        "goal": "增肌",
+        "minutes": 60,
+        "session_type": "mixed",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "leg_press",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "db_rdl",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [
+              "背",
+              "核心"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "leg_extension",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "leg_curl",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "calf",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "腿"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "dead_bug",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "核心"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "elliptical",
+            "sets": 1,
+            "target": 480,
+            "rest": 0,
+            "warmup_minutes": 6
+          }
+        ],
+        "reason": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+        "cardio_minutes": 8,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 6,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "腿举机",
+            "分钟": 6,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "哑铃罗马尼亚硬拉",
+            "分钟": 7,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "坐姿腿屈伸",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "坐姿腿弯举",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "扶椅提踵",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "死虫式",
+            "分钟": 7,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "椭圆机有氧",
+            "分钟": 8,
+            "要求": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 8,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-21",
+        "id": "b478cef41a4446b298a68c560e7c8fa1",
+        "completed": false
+      },
+      {
+        "day": "周四",
+        "day_index": 3,
+        "kind": "通用·力量",
+        "title": "增肌 · 胸肩三头 · 推B",
+        "focus": "push",
+        "variant": "B",
+        "goal": "增肌",
+        "minutes": 60,
+        "session_type": "mixed",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "barbell_press",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "胸"
+            ],
+            "secondary": [
+              "肩",
+              "三头"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "incline_db_press",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "胸"
+            ],
+            "secondary": [
+              "肩",
+              "三头"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "machine_shoulder",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [
+              "三头"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "lateral_raise",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "triceps_pushdown",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "三头"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "elliptical",
+            "sets": 1,
+            "target": 480,
+            "rest": 0,
+            "warmup_minutes": 6
+          }
+        ],
+        "reason": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+        "cardio_minutes": 8,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 6,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "杠铃平板卧推",
+            "分钟": 6,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "上斜哑铃卧推",
+            "分钟": 7,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "坐姿器械肩推",
+            "分钟": 7,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "哑铃侧平举",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "绳索三头下压",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "椭圆机有氧",
+            "分钟": 8,
+            "要求": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 13,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-22",
+        "id": "8b38eb5547e642c59543f0dc3ea14960",
+        "completed": false
+      },
+      {
+        "day": "周五",
+        "day_index": 4,
+        "kind": "通用·力量",
+        "title": "增肌 · 背后二头 · 拉B",
+        "focus": "pull",
+        "variant": "B",
+        "goal": "增肌",
+        "minutes": 60,
+        "session_type": "mixed",
+        "recovery_note": "",
+        "planned_specs": [
+          {
+            "exercise_id": "lat_pulldown",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "背"
+            ],
+            "secondary": [
+              "二头"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "seated_row",
+            "sets": 3,
+            "target": 10,
+            "rest": 120,
+            "rep_min": 8,
+            "rep_max": 12,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "背"
+            ],
+            "secondary": [
+              "二头",
+              "肩"
+            ],
+            "ramp_seconds": 60,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "reverse_fly",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "肩"
+            ],
+            "secondary": [
+              "背"
+            ],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "cable_curl",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "二头"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "dead_bug",
+            "sets": 3,
+            "target": 12,
+            "rest": 60,
+            "rep_min": 10,
+            "rep_max": 15,
+            "rir": "约2次余力，动作质量优先",
+            "warmup_minutes": 6,
+            "primary": [
+              "核心"
+            ],
+            "secondary": [],
+            "ramp_seconds": 0,
+            "progress_note": "尚无这个动作的实际记录，先找到可控制的难度和重量。"
+          },
+          {
+            "exercise_id": "elliptical",
+            "sets": 1,
+            "target": 480,
+            "rest": 0,
+            "warmup_minutes": 6
+          }
+        ],
+        "reason": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+        "cardio_minutes": 8,
+        "aerobic_intensity": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。",
+        "limits": [],
+        "blocks": [
+          {
+            "动作": "一般热身＋专项热身",
+            "分钟": 6,
+            "要求": "先提升体温、活动相关关节，再用轻重量试做主要动作；热身组不计正式组"
+          },
+          {
+            "动作": "高位下拉",
+            "分钟": 6,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "坐姿器械划船",
+            "分钟": 7,
+            "要求": "3组×10次，组间休息120秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "俯身哑铃反向飞鸟",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "绳索弯举",
+            "分钟": 5,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "死虫式",
+            "分钟": 7,
+            "要求": "3组×12次，组间休息60秒；约2次余力，动作质量优先"
+          },
+          {
+            "动作": "椭圆机有氧",
+            "分钟": 8,
+            "要求": "RPE约5–6/10：能说话但不能唱歌；不以器械速度数字代替自身强度。"
+          },
+          {
+            "动作": "机动时间",
+            "分钟": 13,
+            "要求": "用于器材准备、动作学习或额外休息；提前完成可结束，不必加组凑时长"
+          },
+          {
+            "动作": "舒缓活动",
+            "分钟": 3,
+            "要求": "逐渐平稳呼吸，记录实际表现"
+          }
+        ],
+        "date": "2026-10-23",
+        "id": "7854ca3fa53646c18312c84b10142c7d",
+        "completed": false
+      }
+    ],
+    "prescription": {
+      "goal": "增肌",
+      "novice": false,
+      "sets": 3,
+      "strength_days": 6,
+      "target": 10,
+      "rest": 120,
+      "rep_min": 8,
+      "rep_max": 15,
+      "rir": "约2次余力，动作质量优先",
+      "cardio_finish": 8,
+      "warmup_minutes": 6,
+      "cooldown_minutes": 3,
+      "source_ids": [
+        "ACSM-RT-2026",
+        "NSCA-FREQUENCY",
+        "ACSM-WEIGHT-2024",
+        "WHO-ACTIVITY-2020",
+        "CDC-INTENSITY"
+      ],
+      "strategy": "按可用天数选择分化，覆盖胸背腿肩及手臂，优先可恢复的训练量，再根据实际表现增加次数或阻力。",
+      "split": "推拉腿"
+    },
+    "weekly_summary": {
+      "strength_sessions": 6,
+      "cardio_minutes": 48,
+      "moderate_cardio_minutes": 48,
+      "moderate_gap_minutes": 102,
+      "pattern_sets": {
+        "蹲": 6,
+        "髋伸": 6,
+        "伸膝": 6,
+        "屈膝": 6,
+        "小腿": 6,
+        "抗伸展": 12,
+        "推": 12,
+        "肩推": 6,
+        "肩外展": 6,
+        "伸肘": 6,
+        "拉": 12,
+        "肩后展": 6,
+        "屈肘": 6
+      },
+      "muscle_sets": {
+        "胸": 12,
+        "背": 12,
+        "腿": 30,
+        "肩": 18,
+        "二头": 6,
+        "三头": 6,
+        "核心": 12
+      },
+      "secondary_sets": {
+        "胸": 0,
+        "背": 12,
+        "腿": 0,
+        "肩": 18,
+        "二头": 12,
+        "三头": 18,
+        "核心": 6
+      },
+      "muscle_frequency": {
+        "胸": 2,
+        "背": 4,
+        "腿": 2,
+        "肩": 4,
+        "二头": 2,
+        "三头": 2,
+        "核心": 4
+      },
+      "missing_muscles": [],
+      "missing_direct": [],
+      "count_note": "主练组与辅助参与组分别列出，不叠加成所谓有效组；纯徒手拉类阻力有限。有氧为计划时间，实际强度不能由运动名称保证。"
+    },
+    "notes": [
+      "基础动作可以重合，目标差别体现在周频率、正式组量、余力、休息和有氧配比。",
+      "具体组次、目标差异和进阶阈值属于项目的保守起步规则，并非从指南逐字复制的个人处方。",
+      "每周150–300分钟中等强度有氧是长期目标，按可坚持的量逐步增加；力量分钟数不计作有氧。"
+    ],
+    "weekly_minutes": 360,
+    "adjustment": "目标对应的起步负荷",
+    "profile_snapshot": {
+      "name": "有经验·推拉腿",
+      "age": 21,
+      "sex": "男",
+      "height": 175.0,
+      "weight": 70.0,
+      "goal": "增肌",
+      "experience": "有经验",
+      "activity": "轻度活动",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minutes": 60,
+      "equipment": "健身房",
+      "sport": "无",
+      "skill": "投篮",
+      "court": false,
+      "basketball": false,
+      "diet": "普通饮食",
+      "allergies": "",
+      "risk": false,
+      "gym_resources": [
+        "器械推胸",
+        "高位下拉",
+        "坐姿划船",
+        "腿举",
+        "腿弯举",
+        "腿屈伸",
+        "肩推器械",
+        "龙门架",
+        "哑铃",
+        "杠铃与保护架",
+        "训练凳",
+        "单车",
+        "椭圆机",
+        "跑步机"
+      ],
+      "split": "自动",
+      "cardio": "自动"
+    },
+    "revision": "b6d4867a5aa548e297dcbce6ef1004c9",
+    "start": "2026-10-17",
+    "end": "2026-10-23",
+    "evidence": [
+      {
+        "id": "WHO-ACTIVITY-2020",
+        "title": "WHO Guidelines on Physical Activity and Sedentary Behaviour",
+        "publisher": "世界卫生组织",
+        "year": "2020",
+        "kind": "国际公共卫生指南",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK566046/",
+        "reviewed_at": "2026-10-13",
+        "population": "一般成年人；特殊人群需适配",
+        "tags": [
+          "减脂",
+          "增肌",
+          "维持",
+          "有氧",
+          "力量",
+          "运动",
+          "训练",
+          "篮球"
+        ],
+        "summary": "成年人每周建议150–300分钟中等强度有氧活动，或等量高强度活动，并在每周至少2天进行主要肌群的力量训练。活动较少者从少量开始逐步增加。",
+        "limits": "公共健康目标不是个体必须立即达到的训练处方；不能把力量训练分钟数全部算作有氧。",
+        "approved": true
+      },
+      {
+        "id": "ACSM-RT-2026",
+        "title": "ACSM 2026 Resistance Training Guidelines：官方更新摘要",
+        "publisher": "美国运动医学会 ACSM",
+        "year": "2026",
+        "kind": "专业学会官方摘要",
+        "url": "https://acsm.org/resistance-training-guidelines-update-2026/",
+        "population": "健康成年人；竞技运动员需进一步专项设计",
+        "tags": [
+          "增肌",
+          "减脂",
+          "维持",
+          "力量",
+          "训练",
+          "组数",
+          "余力",
+          "力竭",
+          "进阶"
+        ],
+        "summary": "规律训练主要肌群、按目标调整负荷和周训练量。增肌通常受益于较高周训练量；居家与徒手阻力训练也有价值。一般健康成人不必把每组力竭或复杂周期化作为前提。",
+        "limits": "已核验官方更新摘要，未获取全文。项目组次、休息和进阶阈值不是该学会给用户开出的处方；起步模板不保证达到最优增肌量。",
+        "reviewed_at": "2026-10-16",
+        "approved": true
+      },
+      {
+        "id": "ISSN-PROTEIN-2017",
+        "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+        "publisher": "国际运动营养学会 ISSN",
+        "year": "2017",
+        "kind": "专业学会立场声明",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/",
+        "reviewed_at": "2026-10-13",
+        "population": "健康、规律运动的成年人",
+        "tags": [
+          "增肌",
+          "减脂",
+          "蛋白质",
+          "蛋白粉",
+          "营养",
+          "恢复"
+        ],
+        "summary": "对多数健康运动者，每日总蛋白质1.4–2.0克/千克体重通常足以支持肌肉维持与增长。阻力训练和蛋白质摄入共同支持肌蛋白合成。",
+        "limits": "该区间不是人人都应执行的医疗处方。肾病等特殊情况不适用本系统的自动换算，也不代表必须购买蛋白粉。",
+        "approved": true
+      },
+      {
+        "id": "NIDDK-ENERGY",
+        "title": "About the Body Weight Planner",
+        "publisher": "美国国立糖尿病、消化与肾病研究所 NIDDK",
+        "year": "持续更新网页",
+        "kind": "官方能量与活动规划工具说明",
+        "url": "https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner",
+        "tags": [
+          "热量",
+          "能量",
+          "缺口",
+          "减脂",
+          "增肌",
+          "体重",
+          "饮食"
+        ],
+        "summary": "个体体重管理需要将能量摄入和身体活动共同考虑。该官方工具可个性化规划摄入、活动与维持阶段。",
+        "population": "成人，非孕期或哺乳期人群",
+        "limits": "本项目只使用Mifflin–St Jeor与活动系数作起始估算，没有复现NIDDK动态模型；目标百分比为项目设置，不预测固定减重速度。",
+        "approved": true,
+        "reviewed_at": "2026-10-17"
+      },
+      {
+        "id": "NSCA-FREQUENCY",
+        "title": "Determination of Resistance Training Frequency",
+        "publisher": "美国国家体能协会 NSCA",
+        "year": "2017",
+        "kind": "私人教练教材官方节选",
+        "url": "https://www.nsca.com/education/articles/kinetic-select/determination-of-resistance-training-frequency/",
+        "population": "个人训练客户；结合训练经验与整体负担",
+        "tags": [
+          "增肌",
+          "减脂",
+          "维持",
+          "力量",
+          "训练",
+          "频率",
+          "恢复",
+          "排期",
+          "分化"
+        ],
+        "summary": "新手可用每周2–3次不连续的全身阻力训练起步。有经验者可用上下肢分化增加训练频率，同部位留出恢复时间；生活与其他运动负担也会影响排期。",
+        "limits": "教材节选用于频率与恢复原则；本项目按可用日期生成日历，不照搬其面向高级训练者的高频安排。",
+        "reviewed_at": "2026-10-16",
+        "approved": true
+      },
+      {
+        "id": "ACSM-WEIGHT-2024",
+        "title": "Physical Activity and Excess Body Weight and Adiposity for Adults",
+        "publisher": "美国运动医学会 ACSM",
+        "year": "2024",
+        "kind": "专业学会共识摘要",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39277776/",
+        "population": "成人体重和脂肪管理，活动应个体适配",
+        "tags": [
+          "减脂",
+          "减重",
+          "有氧",
+          "运动",
+          "训练",
+          "体重"
+        ],
+        "summary": "体重管理中的身体活动应适当渐进到每周至少150分钟中等强度；收益与活动量有关。没有单一运动模式对减重普遍最优，应结合多种活动及个体条件。",
+        "limits": "仅核验摘要，不把某一种有氧或固定消耗量当作减脂保证。本周起步不足150分钟会显示差距，不强迫新手立即补齐。",
+        "reviewed_at": "2026-10-16",
+        "approved": true
+      },
+      {
+        "id": "CDC-INTENSITY",
+        "title": "How to Measure Physical Activity Intensity",
+        "publisher": "美国疾病控制与预防中心 CDC",
+        "year": "2025",
+        "kind": "官方活动强度解释",
+        "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+        "tags": [
+          "有氧",
+          "强度",
+          "快走",
+          "慢跑",
+          "单车",
+          "椭圆机",
+          "RPE",
+          "训练"
+        ],
+        "summary": "中等相对强度可用0–10评分中的5–6或能说话但不能唱歌判断；较高强度通常只能说几个词。快走、骑行或慢跑是否适合，应结合个人体能与实际强度。",
+        "population": "一般活动强度解释",
+        "limits": "运动名称和器械速度不能保证用户达到某种强度；本项目不会把恢复步行计入中高强度目标。",
+        "approved": true,
+        "reviewed_at": "2026-10-17"
+      }
+    ],
+    "changes": []
+  }
+}

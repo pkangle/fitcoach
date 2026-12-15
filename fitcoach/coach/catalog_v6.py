@@ -116,7 +116,8 @@ def extend(catalog):
     # 2026-10-17 核对原站公开页面的标题与发布者；只把动作和器材相符的教程贴到卡片。
     # 版权视频只链接到原站，不下载或重传；播放器可用性取决于 B 站。
     checked_videos = {
-        "barbell_press": ("BV1t94y1k7Ed", "凯圣王", "第三视角私教课：卧推详解"),
+        "barbell_press": ("BV1ZHzMBmEtj", "凯圣王", "透视学动作①：卧推详解"),
+        "db_press": ("BV1mD421J7o3", "凯圣王", "哑铃平板卧推详解"),
         "incline_db_press": ("BV1aa4y1o7XA", "凯圣王", "上斜哑铃卧推详解"),
         "lat_pulldown": ("BV1dC4y1r7nQ", "凯圣王", "高位下拉详解"),
         "db_squat": ("BV1TT4y1p7YR", "凯圣王", "高脚杯深蹲详解"),
@@ -127,6 +128,10 @@ def extend(catalog):
         "cable_curl": ("BV1sw4m1k7JV", "凯圣王", "龙门绳索弯举详解"),
         "bridge": ("BV1Sh4y1u7Za", "ALEX健身频道", "臀桥教学"),
         "knee_push": ("BV1pN4y157rD", "小五聊运动", "跪姿俯卧撑最详细动作讲解"),
+        "split_squat": ("BV1Bu411z7fp", "言鼎动作学苑", "张丹玥：标准的原地分腿蹲"),
+        "incline_push": ("BV1Ho4JeDEuN", "锻炼大陆", "动作教学系列：上斜俯卧撑"),
+        "machine_shoulder": ("BV1sA411t79i", "正经人儿彭彬", "器械推肩详解（一）"),
+        "triceps_pushdown": ("BV1Q441137GZ", "SiriusMe_YC", "三头绳索下压动作详解"),
     }
     for eid,(bv,publisher,title) in checked_videos.items():
         e=catalog[eid];url="https://www.bilibili.com/video/"+bv+"/"

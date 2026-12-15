@@ -18,8 +18,12 @@ def begin_profile(state, mode, p=None):
 def onboard(store,existing_key=None,p=None):
     seed=Profile(**st.session_state.get("onboarding_seed",asdict(p or Profile())))
     editing=bool(existing_key) and not st.session_state.get("new_profile")
-    st.title("编辑档案" if editing else "建立档案")
+    st.title("编辑档案" if editing else "创建账号")
     st.caption("填写基本信息、训练时间和可用器材。")
+    if st.button("← 返回训练" if editing else "← 返回账号选择",key="on6_back"):
+        st.session_state.update(edit_onboarding=False,new_profile=False)
+        st.session_state.pop("onboarding_seed",None)
+        st.rerun()
     left,right=st.columns([1.45,1],gap="large")
     with left:
         with st.container(border=True):
@@ -75,7 +79,7 @@ def onboard(store,existing_key=None,p=None):
             st.caption("18–64岁一般健康成人可使用自动计划；特殊情况会先进行适用性检查。")
         except ValueError as exc:
             valid=False;st.info(str(exc))
-        if st.button("保存修改并返回训练" if editing else "创建档案并进入训练",type="primary",width="stretch",key="create_profile",disabled=not valid):
+        if st.button("保存修改并返回训练" if editing else "创建账号并开始训练",type="primary",width="stretch",key="create_profile",disabled=not valid):
             from .training import active
             if editing and active(store,existing_key):st.error("先保存进行中的训练，再修改档案。")
             else:
@@ -85,15 +89,17 @@ def onboard(store,existing_key=None,p=None):
                 ws.update(onboarded=True,demo=False,program=create_program(proposed,store.logs(key)))
                 for k in ("pending","training_draft","training_adjustment"):ws.pop(k,None)
                 store.save_profile(key,asdict(proposed));store.save_workspace(key,ws)
-                st.session_state.update(profile_id=key,edit_onboarding=False,new_profile=False)
+                st.session_state.update(profile_id=key,account_signed_out=False,edit_onboarding=False,new_profile=False)
+                st.query_params["profile"]=key
                 st.session_state.pop("onboarding_seed",None)
                 st.rerun()
         if not editing and st.button("先体验示例",key="demo_preview"):
             example=Profile(name="体验者",equipment="健身房",days=[0,2,5],minutes=45)
             key="preview-"+uuid4().hex[:8];store.save_profile(key,asdict(example))
             store.save_workspace(key,{"onboarded":True,"demo":True,"program":create_program(example,[])})
-            st.session_state.update(profile_id=key,edit_onboarding=False,new_profile=False)
+            st.session_state.update(profile_id=key,account_signed_out=False,edit_onboarding=False,new_profile=False)
+            st.query_params["profile"]=key
             st.rerun()
-        if st.session_state.get("edit_onboarding") and st.button("取消，返回原档案",key="cancel_profile"):
+        if st.session_state.get("edit_onboarding") and st.button("取消，返回训练" if editing else "取消，返回账号选择",key="cancel_profile"):
             st.session_state.update(edit_onboarding=False,new_profile=False)
             st.session_state.pop("onboarding_seed",None);st.rerun()

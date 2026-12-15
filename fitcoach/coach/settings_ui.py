@@ -47,22 +47,19 @@ def ai_settings(store, key):
             _changed(store, key)
             st.rerun()
     else:
-        provider = st.selectbox("我的模型服务", list(PROVIDERS), index=list(PROVIDERS).index(st.session_state.ai_provider), format_func=lambda v: PROVIDERS[v]["label"], key="personal_provider_choice")
-        preset = PROVIDERS[provider]
-        same = provider == st.session_state.ai_provider
-        with st.form("personal_ai_" + provider):
-            secret = st.text_input("我的 API Key", type="password", value=st.session_state.ai_key if same else "", key="personal_secret_" + provider)
-            model = st.text_input("模型名称", value=st.session_state.ai_model if same else preset["model"], key="personal_model_" + provider)
-            with st.expander("接口地址（高级）", expanded=provider == "custom"):
-                base_url = st.text_input("OpenAI兼容 Base URL", value=st.session_state.ai_base_url if same else preset["base_url"], key="personal_url_" + provider, help="填写平台文档中的基础地址，程序会拼接/chat/completions。仅支持公网HTTPS。")
+        st.caption("按你的服务文档填写下面三项；模型名称和 Key 不按平台名称做匹配限制。")
+        with st.form("personal_ai"):
+            secret = st.text_input("我的 API Key", type="password", value=st.session_state.ai_key, key="personal_secret")
+            model = st.text_input("模型名称", value=st.session_state.ai_model, key="personal_model", placeholder="例如 qwen-plus")
+            base_url = st.text_input("接口地址（Base URL）", value=st.session_state.ai_base_url, key="personal_url", help="填写兼容 OpenAI Chat Completions 的 HTTPS 地址；可直接粘贴完整 /chat/completions 端点。")
             st.caption("切换后请求使用你的账户和额度。个人Key只保留在本次浏览器会话，刷新重连后可能需要重新填写。")
             if st.form_submit_button("保存并使用我的 AI", type="primary", key="save_personal_ai"):
-                errors = validate_config(provider, secret, base_url, model)
+                errors = validate_config("custom", secret, base_url, model)
                 if errors:
                     for error in errors:
                         st.error(error)
                 else:
-                    st.session_state.update(ai_mode="byok", ai_provider=provider, ai_key=secret.strip(), ai_base_url=base_url.strip(), ai_model=model.strip())
+                    st.session_state.update(ai_mode="byok", ai_provider="custom", ai_key=secret.strip(), ai_base_url=base_url.strip(), ai_model=model.strip())
                     _changed(store, key)
                     st.rerun()
         st.button("断开并清除个人配置", on_click=_clear_personal, key="clear_personal_ai")

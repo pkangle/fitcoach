@@ -3,6 +3,7 @@ from copy import deepcopy
 from dataclasses import asdict
 from io import BytesIO
 import json,os,tempfile,unittest
+from urllib.error import HTTPError
 from pathlib import Path
 from unittest.mock import patch
 from PIL import Image
@@ -60,6 +61,17 @@ class PhotoTests(unittest.TestCase):
             self.assertIsNone(estimate_photo(photo_bytes(),"",AIConfig("offline","dashscope",enabled=False))[0]);send.assert_not_called()
         with patch('coach.food_vision._send',return_value={"choices":[{"message":{"content":"not JSON"}}]}):
             self.assertIsNone(estimate_photo(photo_bytes(),"",config)[0])
+
+    def test_missing_vision_model_has_specific_safe_error(self):
+        config=AIConfig("byok","dashscope","synthetic-key",PROVIDERS["dashscope"]["base_url"],"qwen3-vl-plus")
+        body=BytesIO(json.dumps({"error":{"code":"model_not_found","message":"Model not exist."}}).encode())
+        error=HTTPError(config.endpoint,404,"Not Found",{},body)
+        with patch('coach.food_vision._send',side_effect=error):
+            result,status=estimate_photo(photo_bytes(),"",config)
+        self.assertIsNone(result)
+        self.assertIn("图片模型",status)
+        self.assertIn("业务空间",status)
+        self.assertNotIn("synthetic-key",status)
 
 
 class WorkoutTests(unittest.TestCase):
@@ -123,7 +135,9 @@ class PhotoUITests(unittest.TestCase):
             store=Store();p=Profile();store.save_profile("u",asdict(p));store.save_workspace("u",{"onboarded":True,"program":create_program(p,[])})
             raw=BytesIO(photo_bytes());raw.name="test.png";raw.size=len(raw.getvalue())
             with patch('streamlit.file_uploader',return_value=raw),patch('coach.nutrition_screen.estimate_photo',return_value=(validate_estimate(RESULT),"测试识别")):
-                app=AppTest.from_file(str(ROOT/"app.py"),default_timeout=30).run().switch_page("app_pages/nutrition.py").run()
+                app=AppTest.from_file(str(ROOT/"app.py"),default_timeout=30)
+                app.query_params["profile"]="u"
+                app.run().switch_page("app_pages/nutrition.py").run()
                 app.button(key="analyze_photo").click().run();self.assertFalse(app.exception)
                 self.assertEqual(store.intakes("u"),[])
                 app.text_input(key="photo_description").set_value("只吃一半").run()

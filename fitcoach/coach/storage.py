@@ -4,6 +4,7 @@ import sqlite3
 from contextlib import contextmanager
 from datetime import datetime, timezone, timedelta, date
 from pathlib import Path
+from uuid import uuid4
 
 DEFAULT_DB = Path(__file__).resolve().parents[1] / "data" / "fitcoach.db"
 
@@ -26,6 +27,9 @@ class Store:
             CREATE TABLE IF NOT EXISTS workouts(id TEXT PRIMARY KEY, profile_id TEXT NOT NULL, body TEXT NOT NULL);
             CREATE TABLE IF NOT EXISTS intakes(id TEXT PRIMARY KEY, profile_id TEXT NOT NULL, day TEXT NOT NULL, body TEXT NOT NULL);
             CREATE TABLE IF NOT EXISTS measurements(profile_id TEXT, day TEXT, weight REAL NOT NULL, PRIMARY KEY(profile_id, day));
+            CREATE TABLE IF NOT EXISTS pp_matches(id TEXT PRIMARY KEY, profile_id TEXT NOT NULL, day TEXT NOT NULL, body TEXT NOT NULL);
+            CREATE TABLE IF NOT EXISTS pp_drills(id TEXT PRIMARY KEY, profile_id TEXT NOT NULL, day TEXT NOT NULL, body TEXT NOT NULL);
+            CREATE TABLE IF NOT EXISTS pp_gear(id TEXT PRIMARY KEY, profile_id TEXT NOT NULL, day TEXT NOT NULL, body TEXT NOT NULL);
             """)
 
     @contextmanager
@@ -82,7 +86,7 @@ class Store:
 
     def delete_profile(self, key):
         with self.connect() as con:
-            for table in ("logs", "reports", "workspaces", "workouts", "intakes", "measurements"):
+            for table in ("logs", "reports", "workspaces", "workouts", "intakes", "measurements", "pp_matches", "pp_drills", "pp_gear"):
                 con.execute(f"DELETE FROM {table} WHERE profile_id=?", (key,))
             con.execute("DELETE FROM profiles WHERE id=?", (key,))
 
@@ -130,3 +134,70 @@ class Store:
 
     def measurements(self,key):
         with self.connect() as con:return [{"day":d,"weight":w} for d,w in con.execute("SELECT day,weight FROM measurements WHERE profile_id=? ORDER BY day",(key,))]
+
+    # --- 乒乓球：比赛记录与技术打卡 ---
+    def save_match(self,key,row):
+        from .domain import local_today
+        from .pingpong import match_result,validate_games
+        if not isinstance(row,dict):raise ValueError("比赛记录格式不正确。")
+        day=row.get("day") or local_today().isoformat()
+        if date.fromisoformat(day)>local_today():raise ValueError("不能记录未来比赛。")
+        games=row.get("games") or []
+        validate_games(games)
+        body={"id":row.get("id") or uuid4().hex,"day":day,"opponent":(row.get("opponent") or "").strip()[:30],
+              "games":games,"note":(row.get("note") or "")[:300],"focus":row.get("focus") or ""}
+        body.update(match_result(games))
+        with self.connect() as con:con.execute("INSERT OR REPLACE INTO pp_matches VALUES (?,?,?,?)",(body["id"],key,day,json.dumps(body,ensure_ascii=False)))
+        return body
+
+    def matches(self,key):
+        with self.connect() as con:return [json.loads(r[0]) for r in con.execute("SELECT body FROM pp_matches WHERE profile_id=? ORDER BY day DESC,rowid DESC",(key,))]
+
+    def delete_match(self,key,mid):
+        with self.connect() as con:con.execute("DELETE FROM pp_matches WHERE id=? AND profile_id=?",(mid,key))
+
+    def save_drill(self,key,row):
+        from .domain import local_today
+        from .pingpong import TECHNIQUES
+        if not isinstance(row,dict):raise ValueError("练习记录格式不正确。")
+        day=row.get("day") or local_today().isoformat()
+        if date.fromisoformat(day)>local_today():raise ValueError("不能记录未来练习。")
+        if row.get("technique") not in {t["id"] for t in TECHNIQUES}:raise ValueError("请选择要记录的技术。")
+        sets,minutes=row.get("sets"),row.get("minutes")
+        if type(sets) is not int or not 1<=sets<=60:raise ValueError("练习组数需为 1–60。")
+        if type(minutes) is not int or not 1<=minutes<=300:raise ValueError("练习分钟数需为 1–300。")
+        balls=row.get("balls",0)
+        if balls and (type(balls) is not int or not 1<=balls<=2000):raise ValueError("每组球数不合法。")
+        body={"id":row.get("id") or uuid4().hex,"day":day,"technique":row["technique"],"sets":sets,
+              "balls":balls or 0,"minutes":minutes,"note":(row.get("note") or "")[:300],
+              "source":row.get("source") if row.get("source") in ("计时器","手动") else "手动"}
+        with self.connect() as con:con.execute("INSERT OR REPLACE INTO pp_drills VALUES (?,?,?,?)",(body["id"],key,day,json.dumps(body,ensure_ascii=False)))
+        return body
+
+    def drills(self,key):
+        with self.connect() as con:return [json.loads(r[0]) for r in con.execute("SELECT body FROM pp_drills WHERE profile_id=? ORDER BY day DESC,rowid DESC",(key,))]
+
+    def delete_drill(self,key,did):
+        with self.connect() as con:con.execute("DELETE FROM pp_drills WHERE id=? AND profile_id=?",(did,key))
+
+
+    # --- 乒乓球：器材配置记录 ---
+    def save_gear(self,key,row):
+        from .domain import local_today
+        if not isinstance(row,dict):raise ValueError("器材记录格式不正确。")
+        blade=(row.get("blade") or "").strip()
+        forehand=(row.get("forehand") or "").strip()
+        backhand=(row.get("backhand") or "").strip()
+        if not (blade or forehand or backhand):raise ValueError("至少填写一件器材。")
+        day=row.get("day") or local_today().isoformat()
+        if date.fromisoformat(day)>local_today():raise ValueError("不能记录未来日期。")
+        body={"id":row.get("id") or uuid4().hex,"day":day,"blade":blade[:40],"forehand":forehand[:40],
+              "backhand":backhand[:40],"note":(row.get("note") or "")[:300]}
+        with self.connect() as con:con.execute("INSERT OR REPLACE INTO pp_gear VALUES (?,?,?,?)",(body["id"],key,day,json.dumps(body,ensure_ascii=False)))
+        return body
+
+    def gear(self,key):
+        with self.connect() as con:return [json.loads(r[0]) for r in con.execute("SELECT body FROM pp_gear WHERE profile_id=? ORDER BY day DESC,rowid DESC",(key,))]
+
+    def delete_gear(self,key,gid):
+        with self.connect() as con:con.execute("DELETE FROM pp_gear WHERE id=? AND profile_id=?",(gid,key))

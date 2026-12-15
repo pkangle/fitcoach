@@ -33,10 +33,10 @@ def main():
             assert not app.exception, app.exception
             app.button(key="demo_preview").click().run()
             assert not app.exception, app.exception
-            for page in ["app_pages/coach.py", "app_pages/week.py", "app_pages/progress.py", "app_pages/library.py", "app_pages/nutrition.py"]:
+            for page in ["app_pages/coach.py", "app_pages/week.py", "app_pages/progress.py", "app_pages/library.py", "app_pages/nutrition.py", "app_pages/pingpong.py"]:
                 app.switch_page(page).run()
                 assert not app.exception, (page, app.exception)
-    print("Onboarding and all 6 pages loaded successfully with an isolated database.")
+    print("Onboarding and all 7 pages loaded successfully with an isolated database.")
 
 
 if __name__ == "__main__":

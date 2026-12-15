@@ -40,7 +40,3 @@ with st.expander("谭成义与凯圣王：按肌群选择整节跟练"):
     if st.checkbox("在这里打开课程播放器",key="tan_course_player"):
         bv=re.search(r"BV[0-9A-Za-z]{10}",course["url"])
         if bv:st.iframe("https://player.bilibili.com/player.html?bvid="+bv.group()+"&autoplay=0",height=350,alt=course["title"])
-
-with st.expander("上传自己的深蹲 / 卧推视频做侧面观测"):
-    from coach.ui import video_tool
-    video_tool()

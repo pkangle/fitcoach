@@ -25,7 +25,7 @@ def reset_profile_state(state):
     names = {"workout_id", "pose_result", "draft", "onboard_step", "actual_workout_minutes", "workout_fatigue",
              "workout_pain", "workout_note", "preworkout_pain", "today_minutes", "today_equipment", "show_finish_id", "training_finished"}
     for name in list(state):
-        if name in names or name in ("ai_meal_estimate","energy_review","energy_ratio","food_day_complete","food_complete_signature","plan_ai_question","records_day","record_kind","manual_food_clear") or name.startswith(("v7_","photo_","food_photo_","food_camera_","food_selected_","card_","intake_","label_","measured_","weight_day","on6_","actual_set_", "weight_set_", "rir_set_", "replacement_", "current_item_")) or name.endswith(("_question", "_answer", "_answer_origin", "_video")):
+        if name in names or name in ("ai_meal_estimate","energy_review","energy_ratio","food_day_complete","food_complete_signature","plan_ai_question","records_day","record_kind","manual_food_clear","progress_review") or name.startswith(("v7_","photo_","food_photo_","food_camera_","food_selected_","card_","intake_","label_","measured_","weight_day","on6_","coach_video_","actual_set_", "weight_set_", "rir_set_", "replacement_", "current_item_")) or name.endswith(("_question", "_answer", "_answer_origin", "_video")):
             state.pop(name, None)
 
 
@@ -82,33 +82,41 @@ def blocks(session, checkable=False):
                 st.checkbox("完成这一项", key=f'block_{session["id"]}_{i}')
 
 
-@st.dialog("你的偏好与连接", width="large")
 def settings():
     store, key, p, ws = context()
     from .training import active
-    from .llm import structured_coach
-    st.subheader(p.name + "的训练偏好")
-    st.write(f'{GOAL_LABELS[p.goal]} · 每周{len(p.days)}天 · 每次{p.minutes}分钟 · {p.equipment}')
+    from .account_ui import avatar, sign_out
+    editing_blocked = bool(active(store, key))
+    st.title("设置")
+    with st.container(horizontal=True,vertical_alignment="center"):
+        avatar(key,p.name,44)
+        st.subheader(p.name)
+    if st.button("返回训练",icon=":material/arrow_back:",key="leave_settings"):
+        st.switch_page("app_pages/training.py")
     def edit_profile():
         from .onboarding_v6 import begin_profile
         begin_profile(st.session_state,"edit",p)
-    if st.button("重新调整目标与时间", key="edit_profile_button", on_click=edit_profile, icon=":material/tune:", disabled=bool(active(store, key))):
-        st.rerun()
-    with st.expander("教练服务 · 默认项目AI / 我的AI", icon=":material/chat:"):
+    st.button("编辑档案", key="edit_profile_button", on_click=edit_profile,
+              icon=":material/edit:", disabled=editing_blocked)
+    if editing_blocked:
+        st.caption("当前有进行中的训练。完成或结束训练后，即可修改档案。")
+    preference_tab, ai_tab, account_tab = st.tabs(["个人档案", "AI 服务", "账号"])
+    with preference_tab:
+        st.write(f'{GOAL_LABELS[p.goal]} · 每周{len(p.days)}天 · 每次{p.minutes}分钟 · {p.equipment}')
+        st.caption("点上方“编辑档案”，可修改名称、身高体重、目标、训练时间和可用器材。")
+    with ai_tab:
+        st.subheader("教练 API")
         from .settings_ui import ai_settings
         ai_settings(store, key)
-    with st.expander("拍照识别服务",icon=":material/photo_camera:"):
-        from .vision_settings import vision_settings
-        vision_settings()
-    with st.expander("档案与数据"):
-        profiles = store.profiles()
-        other = st.selectbox("切换本机档案", list(profiles), index=list(profiles).index(key), format_func=lambda k: profiles[k]["name"] + " · " + k[:6])
-        if st.button("切换档案"):
-            st.session_state.profile_id = other
-            reset_profile_state(st.session_state)
-            st.rerun()
+        with st.expander("拍照识别 API",icon=":material/photo_camera:"):
+            from .vision_settings import vision_settings
+            vision_settings()
+    with account_tab:
+        st.write("这个账号的训练和饮食记录只保存在本机。")
+        st.button("退出当前账号",key="signout_account",width="stretch",on_click=sign_out)
+        st.caption("退出后到账号选择页切换或新建账号。记录保留；个人 API Key 从当前浏览器会话中清除。")
         st.download_button("导出我的数据", json.dumps({"profile": asdict(p), "workspace": ws, "logs": store.logs(key), "workouts": store.workouts(key), "intakes":store.intakes(key,include_void=True), "measurements":store.measurements(key)}, ensure_ascii=False, indent=2), "fitcoach-data.json", "application/json")
-        st.caption("仅保存在本机。此版本没有公网账号隔离。")
+        st.caption("账号选择仅用于区分本机档案；当前版本没有密码验证或公网账号隔离。")
     if ws.get("paused"):
         with st.expander("训练暂停状态"):
             st.write(ws["paused"])

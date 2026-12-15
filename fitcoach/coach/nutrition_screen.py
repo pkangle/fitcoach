@@ -47,8 +47,7 @@ def _photo_entry(store,key,day):
     else:
         st.caption("拍照识别需要图片模型。配置前可以使用下方的手动记录。")
         if st.button("配置拍照识别",key="photo_settings"):
-            from .ui import settings
-            settings()
+            st.switch_page("app_pages/settings.py")
     if st.button("识别食物与热量",type="primary",width="stretch",key="analyze_photo",disabled=photo is None or not config.configured or not config.enabled):
         with st.spinner("正在识别食物…"):result,status=estimate_photo(photo.getvalue(),description,config)
         st.session_state.photo_result={"fingerprint":fingerprint,"result":result,"status":status}

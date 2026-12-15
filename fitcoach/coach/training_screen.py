@@ -55,8 +55,9 @@ def _tutorial(e,prefix,novice,movement=None,workout=None,p=None):
                 st.iframe(e["player"],height=300,alt=e["name"]+"教学视频")
         else:st.caption("暂无对应动作视频。")
         if st.button("有疑问？问教练",key=prefix+"_ask",icon=":material/chat:"):
-            st.session_state.coach_selected_exercise=e["id"]
-            st.switch_page("app_pages/coach.py")
+            from .coach_dialog import coach_dialog
+            st.session_state.coach_dialog_exercise=e["id"]
+            coach_dialog()
         if workout and workout.get("status")=="in_progress":
             st.divider()
             adjust_movement(movement,workout)

@@ -94,8 +94,9 @@ def teaching(eid, prefix=""):
         if e.get("review"):
             st.caption(e["review"])
     if st.button("这个动作有问题？问教练",key=prefix+eid+"_ask",icon=":material/chat:"):
-        st.session_state.coach_selected_exercise=eid
-        st.switch_page("app_pages/coach.py")
+        from .coach_dialog import coach_dialog
+        st.session_state.coach_dialog_exercise=eid
+        coach_dialog()
 
 
 def _review_panel(store, key, ws, finished, just_finished):

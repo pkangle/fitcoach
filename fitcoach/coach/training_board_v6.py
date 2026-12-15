@@ -92,10 +92,9 @@ def _ai_panel(store,key,p,ws,cache):
                 st.rerun()
             else:st.warning(result["status"])
         if not status["enabled"]:
-            st.caption("可在侧栏「偏好与设置」配置训练教练。")
+            st.caption("可在侧栏「设置 → AI 服务」配置训练教练。")
             if st.button("AI服务设置",key="open_ai_settings"):
-                from .ui import settings
-                settings()
+                st.switch_page("app_pages/settings.py")
         proposal=ws.get("ai_proposal")
         if proposal and proposal["result"].get("source_revision")==cache.get("source_revision"):
             result=proposal["result"]

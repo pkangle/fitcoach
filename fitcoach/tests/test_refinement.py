@@ -17,7 +17,7 @@ class RefinementTests(unittest.TestCase):
                 self.assertIsNone(e.get("player"))
                 self.assertFalse(e.get("related_course"))
                 self.assertFalse(e.get("fallback_videos"))
-        self.assertGreaterEqual(sum(e.get("video_match")=="exact" and bool(e.get("video_page")) for e in CATALOG.values()),17)
+        self.assertGreaterEqual(sum(e.get("video_match")=="exact" and bool(e.get("video_page")) for e in CATALOG.values()),23)
         self.assertIsNone(CATALOG["db_floor_press"].get("video_page"))
 
     def test_action_question_works_during_workout_without_changing_it(self):

@@ -58,7 +58,7 @@ def nutrition_page():
                 st.session_state.ai_meal_estimate={"result":result,"status":status,"description":desc,"scene":scene,"profile":key}
             saved=st.session_state.get("ai_meal_estimate",{})
             result=saved.get("result") if saved.get("description")==desc and saved.get("scene")==scene and saved.get("profile")==key else None
-            if not service["enabled"]:st.info("AI服务未配置。可先手动记录，或到偏好与设置配置项目/个人AI。")
+            if not service["enabled"]:st.info("AI 服务未配置。可先手动记录，或到「设置 → AI 服务」配置个人连接。")
             if result:
                 st.write(f'AI估算：{result["kcal_low"]}–{result["kcal_high"]} kcal')
                 for note in result["assumptions"][:6]:st.caption(str(note))
